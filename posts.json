@@ -1,5 +1,30 @@
 [
- {"episode":"mama","file":"VertexResale_rolik_3_mama.mp4","title":"Мама продала мой аккаунт","date":"2026-12-26T18:00:00","plot":"Мама продала аккаунт Асхаба, чтобы освободить место; в конце выбирает аккаунт себе"},
- {"episode":"fake","file":"VertexResale_rolik_4_priznaki_feika.mp4","title":"3 признака фейка","date":"2026-12-28T18:00:00","plot":"Ахмед останавливает перевод и называет 3 признака фейка"},
- {"episode":"shop","file":"VertexResale_rolik_5_magazin.mp4","title":"Асхаб в магазине VertexResale","date":"2026-12-30T18:00:00","plot":"Асхаб в пиксельном магазине, спрашивает про почту и гарант, просит чай"}
+ {
+  "episode": "mama",
+  "file": "VertexResale_rolik_3_mama.mp4",
+  "title": "Мама продала мой аккаунт",
+  "date": "2026-12-26T18:00:00",
+  "plot": "Мама продала аккаунт Асхаба, чтобы освободить место; в конце выбирает аккаунт себе"
+ },
+ {
+  "episode": "fake",
+  "file": "VertexResale_rolik_4_priznaki_feika.mp4",
+  "title": "3 признака фейка",
+  "date": "2026-12-28T18:00:00",
+  "plot": "Ахмед останавливает перевод и называет 3 признака фейка"
+ },
+ {
+  "episode": "shop",
+  "file": "VertexResale_rolik_5_magazin.mp4",
+  "title": "Асхаб в магазине VertexResale",
+  "date": "2026-12-30T18:00:00",
+  "plot": "Асхаб в пиксельном магазине, спрашивает про почту и гарант, просит чай"
+ },
+ {
+  "episode": "mama2",
+  "file": "VertexResale_rolik_6_mama_v_igre.mp4",
+  "title": "Мама играет лучше меня",
+  "date": "2027-01-01T18:00:00",
+  "plot": "Мама играет лучше Асхаба и выгоняет его из сквада; он готовит ужин"
+ }
 ]
