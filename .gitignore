@@ -1,0 +1,10 @@
+voices/
+asr/
+wav/
+scenes/
+__pycache__/
+*.wav
+l_*.txt
+check_*.png
+st_*.png
+tmp.wav
